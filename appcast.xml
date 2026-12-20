@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Myaku</title>
+        <item>
+            <title>1.0.2</title>
+            <pubDate>Sun, 20 Dec 2026 11:36:29 +0900</pubDate>
+            <link>https://github.com/TokyoMindLabs/tml-myaku-releases/releases</link>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/TokyoMindLabs/tml-myaku-releases/releases/download/v1.0.2/Myaku-1.0.2-3.zip" length="3095364" type="application/octet-stream" sparkle:edSignature="6H/YTeUK5izEeGKD/fwwu0ZIMYVqKHINES5M5kzd+P0ak8bL0kRhXS6Gz0IW4GjVh1HMMUD3XGEs7GEdCxbqAw=="/>
+        </item>
+    </channel>
+</rss>
